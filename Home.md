@@ -9,3 +9,5 @@
 | Michael Rodriguez | Developer | mr33701n@pace.edu |
 | [Ryan Faranda](https://github.com/Ryan-Faranda) | Developer | ryan.faranda3@gmail.com |
 | [Vinicius Covre](https://github.com/vinacovre) | Product Owner| viniassis@me.com |
+
+## _**Ideal Proposal**_
