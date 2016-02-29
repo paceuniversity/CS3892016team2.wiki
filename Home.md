@@ -11,4 +11,4 @@
 | [Vinicius Covre](https://github.com/vinacovre) | Product Owner| viniassis@me.com |
 
 ## _**Ideal Proposal**_
-[link](https://github.com/paceuniversity/CS3892016team2/wiki/Ideal-Proposal)
+[Ideal Proposal](https://github.com/paceuniversity/CS3892016team2/wiki/Ideal-Proposal)
