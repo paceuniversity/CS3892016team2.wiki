@@ -33,9 +33,7 @@ Finally, one risk would be the case of creating some fights because of extreme r
 * Kite Fever ([Google Play](https://play.google.com/store/apps/details?id=com.csharks.kitefever&hl=pt)) - Game of kite fights.
 * Real Kite - O jogo da PIPA ([Google Play](https://play.google.com/store/apps/details?id=com.AnimaGames.RealKite&hl=pt)) - Game of kite fights.
 * Kyte - Kite Flying Game ([Google Play](https://play.google.com/store/apps/details?id=com.gameeon.kyte&hl=pt)) - Game of kite fights.
-* Kites Mumbai (App Store | Google Play) - Game of flying kites.
-* Kite Fights | Kite Flying Game (App Store | Google Play) - Game of flying kites.
-* Pipa Combate Mania:Battle Kite (App Store | Google Play) - Game of kite fights.
-* Battle of Kites - Pipas (App Store | Google Play) - Game of kite fights.
+* Kites Mumbai ([Google Play](https://play.google.com/store/apps/details?id=com.gameeon.kitesmumbai&hl=pt)) - Game of flying kites.
 
 ## **10. Links and Material**
+[Article](http://www.nytimes.com/2014/07/15/opinion/brazil-kite-fight.html?_r=0) and [Video](https://www.youtube.com/watch?v=sl3qWHkqfI8)
