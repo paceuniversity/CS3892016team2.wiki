@@ -31,47 +31,28 @@
 * We need to have access to all the content in one click!
 
 ## _**Sprint 1**_
-1 Sprint Planning / Goal
-2 Scrums
-* Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
-3 Demo & Retrospectives (the demo has a video)
-4 Code
-* Link to the code. Be sure that all team members contribute to the code.
-5 Testing
-* Link to bug reports organized by sprint
-* Testing report
-6 Auditing
-* Red/orange/green status
-* Auditing report
+* Sprint Planning / Goal
+* Scrums (Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted)
+* Demo & Retrospectives (the demo has a video)
+* Code (Link to the code. Be sure that all team members contribute to the code.)
+* Testing (Link to bug reports organized by sprint, Testing report)
+* Auditing (Red/orange/green status, Auditing report)
 
 ## _**Sprint 2**_
 * Sprint Planning / Goal
-* Scrums
-- Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
+* Scrums (Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted)
 * Demo & Retrospectives (the demo has a video)
-* Code
-- Link to the code. Be sure that all team members contribute to the code.
-* Testing
-- Link to bug reports organized by sprint
-- Testing report
-* Auditing
-- Red/orange/green status
-- Auditing report
+* Code (Link to the code. Be sure that all team members contribute to the code.)
+* Testing (Link to bug reports organized by sprint, Testing report)
+* Auditing (Red/orange/green status, Auditing report)
 
 ## _**Sprint 3**_
 * Sprint Planning / Goal
-* Scrums
-- Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
+* Scrums (Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted)
 * Demo & Retrospectives (the demo has a video)
-* Code
-- Link to the code. Be sure that all team members contribute to the code.
-* Testing
-- Link to bug reports organized by sprint
-- Testing report
-* Auditing
-- Red/orange/green status
-- Auditing report
-
+* Code (Link to the code. Be sure that all team members contribute to the code.)
+* Testing (Link to bug reports organized by sprint, Testing report)
+* Auditing (Red/orange/green status, Auditing report)
 ## _**Process Desription**_
 * Reflection on the process used during the project (to be done at the end of the semester)
 
