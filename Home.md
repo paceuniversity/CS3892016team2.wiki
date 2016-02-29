@@ -5,7 +5,7 @@
 
 | Names | Role | Email |
 |:-----:|:-----:|:----:|
-| [Christian O'Brien](https://github.com/christianobrien) | Developer | christian.obrien@hotmail.com |
+| [Christian O'Brien](https://github.com/christianobrien) | Scrum Master | christian.obrien@hotmail.com |
 | Michael Rodriguez | Developer | mr33701n@pace.edu |
 | [Ryan Faranda](https://github.com/Ryan-Faranda) | Developer | ryan.faranda3@gmail.com |
 | [Vinicius Covre](https://github.com/vinacovre) | Product Owner| viniassis@me.com |
