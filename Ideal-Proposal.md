@@ -28,11 +28,11 @@ Finally, one risk would be the case of creating some fights because of extreme r
 
 ## **9.	What similar apps exist on the market? (at least 5 apps with links and descriptions)**
 * Kite Fighting ([App Store](https://itunes.apple.com/us/app/kite-fighting/id1008857841?mt=8) | [Google Play](https://play.google.com/store/apps/details?id=br.pipacombate.maiworm&hl=pt)) – Game of kite fights.
-* Pocket Kite ([App Store](https://itunes.apple.com/us/app/pocket-kite/id316515261?mt=8) | Google Play) – Game of flying kites.
-* Kitty Kites - The Adventures of a Fat Cat (App Store | Google Play) – Game of cats flying in kites, like Flappy Bird.
-* Kite Fever (App Store | Google Play) - Game of kite fights.
-* Real Kite - O jogo da PIPA (App Store | Google Play) - Game of kite fights.
-* Kyte - Kite Flying Game (App Store | Google Play) - Game of kite fights.
+* Pocket Kite ([App Store](https://itunes.apple.com/us/app/pocket-kite/id316515261?mt=8)) – Game of flying kites.
+* Kitty Kites - The Adventures of a Fat Cat ([App Store](https://itunes.apple.com/us/app/kitty-kites-adventures-fat/id958450782?mt=8) | [Google Play](https://play.google.com/store/apps/details?id=com.nickmaurer.kittykites&hl=pt)) – Game of cats flying in kites, like Flappy Bird.
+* Kite Fever ([Google Play](https://play.google.com/store/apps/details?id=com.csharks.kitefever&hl=pt)) - Game of kite fights.
+* Real Kite - O jogo da PIPA ([Google Play](https://play.google.com/store/apps/details?id=com.AnimaGames.RealKite&hl=pt)) - Game of kite fights.
+* Kyte - Kite Flying Game ([Google Play](https://play.google.com/store/apps/details?id=com.gameeon.kyte&hl=pt)) - Game of kite fights.
 * Kites Mumbai (App Store | Google Play) - Game of flying kites.
 * Kite Fights | Kite Flying Game (App Store | Google Play) - Game of flying kites.
 * Pipa Combate Mania:Battle Kite (App Store | Google Play) - Game of kite fights.
