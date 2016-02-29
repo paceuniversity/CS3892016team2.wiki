@@ -20,19 +20,19 @@
 [Calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York)
 
 ## _**Product Backlog**_
-*•Link to the issues labelled by ‘Product Backlog’
+* •Link to the issues labelled by ‘Product Backlog’
 
 ## _**Architecture & Design**_
-*•Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+* •Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 
 ## _**Content**_
-*•Link to the content (questionnaire, pictures, links etc…)
-*•This may be in GitHub issues and labelled as Content
-*•We need to have access to all the content in one click!
+* •Link to the content (questionnaire, pictures, links etc…)
+* •This may be in GitHub issues and labelled as Content
+* •We need to have access to all the content in one click!
 
 ## _**Sprint 1**_
-*•Sprint Planning / Goal
-*•Scrums
+* •Sprint Planning / Goal
+* •Scrums
 * -Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
 *•Demo & Retrospectives (the demo has a video)
 *•Code
