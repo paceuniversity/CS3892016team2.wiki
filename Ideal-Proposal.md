@@ -27,8 +27,8 @@ The other may be the design of the app, since no one in the group has abilities 
 Finally, one risk would be the case of creating some fights because of extreme rivalry in the kite championships.
 
 ## **9.	What similar apps exist on the market? (at least 5 apps with links and descriptions)**
-* Kite Fighting (App Store | Google Play) – Game of kite fights.
-* Pocket Kite (App Store | Google Play) – Game of flying kites.
+* Kite Fighting ([App Store](https://itunes.apple.com/us/app/kite-fighting/id1008857841?mt=8) | [Google Play](https://play.google.com/store/apps/details?id=br.pipacombate.maiworm&hl=pt)) – Game of kite fights.
+* Pocket Kite ([App Store](https://itunes.apple.com/us/app/pocket-kite/id316515261?mt=8) | Google Play) – Game of flying kites.
 * Kitty Kites - The Adventures of a Fat Cat (App Store | Google Play) – Game of cats flying in kites, like Flappy Bird.
 * Kite Fever (App Store | Google Play) - Game of kite fights.
 * Real Kite - O jogo da PIPA (App Store | Google Play) - Game of kite fights.
