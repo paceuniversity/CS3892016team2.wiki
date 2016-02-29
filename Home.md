@@ -20,5 +20,64 @@
 [Calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York)
 
 ## _**Product Backlog**_
+•Link to the issues labelled by ‘Product Backlog’
 
 ## _**Architecture & Design**_
+•Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+
+## _**Content**_
+•Link to the content (questionnaire, pictures, links etc…)
+•This may be in GitHub issues and labelled as Content
+•We need to have access to all the content in one click!
+
+## _**Sprint 1**_
+•Sprint Planning / Goal
+•Scrums
+ -Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
+•Demo & Retrospectives (the demo has a video)
+•Code
+ -Link to the code. Be sure that all team members contribute to the code.
+•Testing
+ -Link to bug reports organized by sprint
+ -Testing report
+•Auditing
+ -Red/orange/green status
+ -Auditing report
+
+## _**Sprint 2**_
+•Sprint Planning / Goal
+•Scrums
+ -Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
+•Demo & Retrospectives (the demo has a video)
+•Code
+ -Link to the code. Be sure that all team members contribute to the code.
+•Testing
+ -Link to bug reports organized by sprint
+ -Testing report
+•Auditing
+ -Red/orange/green status
+ -Auditing report
+
+## _**Sprint 3**_
+•Sprint Planning / Goal
+•Scrums
+ -Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
+•Demo & Retrospectives (the demo has a video)
+•Code
+ -Link to the code. Be sure that all team members contribute to the code.
+•Testing
+ -Link to bug reports organized by sprint
+ -Testing report
+•Auditing
+ -Red/orange/green status
+ -Auditing report
+
+## _**Process Desription**_
+•Reflection on the process used during the project (to be done at the end of the semester)
+
+## _**Communications**_
+•Description of all the team communication (chats, face-to-face meetings, SMS, social networks…) 
+
+## _**Tools**_
+•List of tools for the project organized by Project Management, Technical and Communications tools
+•List all the tools
