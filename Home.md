@@ -63,6 +63,6 @@ To communicate, our team (in order) used Face-to-face/Class time, Slack, SMS, an
 
 ## _**Tools**_
 *List of all tools for the project organized by Project Management, Technical and Communications tools*  
-Tools used so far are:
-+ 
-+
+Tools used so far are:  
++  
++  
