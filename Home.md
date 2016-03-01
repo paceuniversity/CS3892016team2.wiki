@@ -30,7 +30,8 @@ Meu Pipa is an app that allows the user to quickly and easily find groups kite f
 
 ## _**Sprint 1**_
 * Sprint Planning / Goal
-* Scrums (Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted)
+* Scrums  
+ (Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted)
 * Demo & Retrospectives (the demo has a video)
 * Code (Link to the code. Be sure that all team members contribute to the code.)
 * Testing (Link to bug reports organized by sprint, Testing report)
@@ -38,7 +39,8 @@ Meu Pipa is an app that allows the user to quickly and easily find groups kite f
 
 ## _**Sprint 2**_
 * Sprint Planning / Goal
-* Scrums (Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted)
+* Scrums  
+ (Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted)
 * Demo & Retrospectives (the demo has a video)
 * Code (Link to the code. Be sure that all team members contribute to the code.)
 * Testing (Link to bug reports organized by sprint, Testing report)
@@ -46,7 +48,8 @@ Meu Pipa is an app that allows the user to quickly and easily find groups kite f
 
 ## _**Sprint 3**_
 * Sprint Planning / Goal
-* Scrums (Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted)
+* Scrums   
+ (Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted)
 * Demo & Retrospectives (the demo has a video)
 * Code (Link to the code. Be sure that all team members contribute to the code.)
 * Testing (Link to bug reports organized by sprint, Testing report)
@@ -59,7 +62,7 @@ Reflection on the process used during the project *(to be done at the end of the
 To communicate, our team (in order) used Face-to-face/Class time, Slack, SMS, and email.
 
 ## _**Tools**_
-*List of all tools for the project organized by Project Management, Technical and Communications tools*
+*List of all tools for the project organized by Project Management, Technical and Communications tools*  
 Tools used so far are:
 + 
 +
