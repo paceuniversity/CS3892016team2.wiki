@@ -20,13 +20,13 @@ Meu Pipa is an app that allows the user to quickly and easily find groups kite f
 [Calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York)
 
 ## _**Product Backlog**_
-* Link to the issues labelled by ‘Product Backlog’
+*Link to the issues labelled by ‘Product Backlog’*
 
 ## _**Architecture & Design**_
-* Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+*Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present*
 
 ## _**Content**_
-* [Article & Video on Kite Dlying](http://www.nytimes.com/2014/07/15/opinion/brazil-kite-fight.html?_r=0)
+[Article & Video on Kite Flying](http://www.nytimes.com/2014/07/15/opinion/brazil-kite-fight.html?_r=0)
 
 ## _**Sprint 1**_
 * Sprint Planning / Goal
@@ -53,14 +53,13 @@ Meu Pipa is an app that allows the user to quickly and easily find groups kite f
 * Auditing (Red/orange/green status, Auditing report)
 
 ## _**Process Desription**_
-* Reflection on the process used during the project (to be done at the end of the semester)
+Reflection on the process used during the project *(to be done at the end of the semester)*
 
 ## _**Communications**_
 To communicate, our team (in order) used Face-to-face/Class time, Slack, SMS, and email.
 
 ## _**Tools**_
-* List of tools for the project organized by Project Management, Technical and Communications tools
-* List all the tools
+*List of all tools for the project organized by Project Management, Technical and Communications tools*
 Tools used so far are:
-* 
-*
++ 
++
