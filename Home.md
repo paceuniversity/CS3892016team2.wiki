@@ -24,6 +24,9 @@ Meu Pipa is an app that allows the user to quickly and easily find groups kite f
 
 [Google Docs Spreadsheet](https://docs.google.com/spreadsheets/d/1Arsn7rbqw94aZz50tv5LqOdCNWV-R8CJk4BVjpL6Bl8/edit#gid=0)
 
+## _**Sketch**_
+[Sketch](http://i.imgur.com/zbytCuS.jpg)
+
 ## _**Architecture & Design**_
 *Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present*
 
