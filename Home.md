@@ -33,7 +33,7 @@ Meu Pipa is an app that allows the user to quickly and easily find groups kite f
 
 Sketch (Version 2) - [image 1](http://i.imgur.com/lYyigGk.jpg) & [image 2](http://i.imgur.com/Kbntkxy.jpg)
 
-[VORD requirement elicitation]http://bit.ly/1UNzZB5
+[VORD requirement elicitation](http://bit.ly/1UNzZB5)
 
 [Roman's Persona](http://i.imgur.com/sV2MSpX.jpg)
 
