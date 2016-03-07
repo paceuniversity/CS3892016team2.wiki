@@ -22,7 +22,7 @@ Meu Pipa is an app that allows the user to quickly and easily find groups kite f
 ## _**Product Backlog**_
 [Issues](https://github.com/paceuniversity/CS3892016team2/issues)
 
-[Google Docs Spreadsheet](https://docs.google.com/spreadsheets/d/1Arsn7rbqw94aZz50tv5LqOdCNWV-R8CJk4BVjpL6Bl8/edit#gid=0)
+[Google Docs Spreadsheet](https://docs.google.com/spreadsheets/d/1Arsn7rbqw94aZz50tv5LqOdCNWV-R8CJk4BVjpL6Bl8/edit?pref=2&pli=1#gid=1528932950)
 
 [Product Backlog Validation sketch](http://i.imgur.com/FPhogun.jpg)
 
