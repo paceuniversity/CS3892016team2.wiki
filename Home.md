@@ -27,13 +27,15 @@ Meu Pipa is an app that allows the user to quickly and easily find groups kite f
 [Product Backlog Validation sketch](http://i.imgur.com/FPhogun.jpg)
 
 ## _**Additional Information**_
-[Sketch (Version 1)] - (http://i.imgur.com/zbytCuS.jpg)
+[Slack (Team 2)](https://cs3892016.slack.com/messages/team_2/)
 
-[Sketch (Version 2)] - [image 1](http://i.imgur.com/lYyigGk.jpg) & [image 2](http://i.imgur.com/Kbntkxy.jpg)
+[Sketch (Version 1)](http://i.imgur.com/zbytCuS.jpg)
 
-[VORD requirement elicitation] - http://bit.ly/1UNzZB5
+Sketch (Version 2) - [image 1](http://i.imgur.com/lYyigGk.jpg) & [image 2](http://i.imgur.com/Kbntkxy.jpg)
 
-[Roman's Persona] - (http://i.imgur.com/sV2MSpX.jpg)
+[VORD requirement elicitation]http://bit.ly/1UNzZB5
+
+[Roman's Persona](http://i.imgur.com/sV2MSpX.jpg)
 
 [Scenarios](https://github.com/paceuniversity/CS3892016team2/wiki/Scenarios)
 
