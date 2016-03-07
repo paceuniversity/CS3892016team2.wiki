@@ -33,7 +33,7 @@ Meu Pipa is an app that allows the user to quickly and easily find groups kite f
 
 [VORD requirement elicitation] - http://bit.ly/1UNzZB5
 
-[Roman's Persona] - (http://imgur.com/sV2MSpX)
+[Roman's Persona] - (http://i.imgur.com/sV2MSpX.jpg)
 
 [Scenarios](https://github.com/paceuniversity/CS3892016team2/wiki/Scenarios)
 
