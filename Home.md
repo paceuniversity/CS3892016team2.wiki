@@ -35,7 +35,7 @@ Meu Pipa is an app that allows the user to quickly and easily find groups kite f
 
 [Roman's Persona] - (http://imgur.com/sV2MSpX)
 
-[Scenarios] - (https://github.com/paceuniversity/CS3892016team2/wiki/Scenarios)
+[Scenarios](https://github.com/paceuniversity/CS3892016team2/wiki/Scenarios)
 
 ## _**Architecture & Design**_
 *Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present*
