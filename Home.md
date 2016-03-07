@@ -25,13 +25,15 @@ Meu Pipa is an app that allows the user to quickly and easily find groups kite f
 [Google Docs Spreadsheet](https://docs.google.com/spreadsheets/d/1Arsn7rbqw94aZz50tv5LqOdCNWV-R8CJk4BVjpL6Bl8/edit#gid=0)
 
 ## _**Additional Information**_
-[Sketch (Version 1)](http://i.imgur.com/zbytCuS.jpg)
+[Sketch (Version 1)] - (http://i.imgur.com/zbytCuS.jpg)
 
-Sketch (Version 2) - [image 1](http://i.imgur.com/lYyigGk.jpg) & [image 2](http://i.imgur.com/Kbntkxy.jpg)
+[Sketch (Version 2)] - [image 1](http://i.imgur.com/lYyigGk.jpg) & [image 2](http://i.imgur.com/Kbntkxy.jpg)
 
-[Roman's Persona](http://imgur.com/sV2MSpX)
+[VORD requirement elicitation] - http://bit.ly/1UNzZB5
 
-[Scenarios](https://github.com/paceuniversity/CS3892016team2/wiki/Scenarios)
+[Roman's Persona] - (http://imgur.com/sV2MSpX)
+
+[Scenarios] - (https://github.com/paceuniversity/CS3892016team2/wiki/Scenarios)
 
 ## _**Architecture & Design**_
 *Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present*
