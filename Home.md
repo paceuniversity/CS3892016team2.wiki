@@ -14,42 +14,33 @@
 Meu Pipa is an app that allows the user to quickly and easily find groups kite fighting and then join them. They can do this by location to see where people are currently playing or planning on playing. They also will be able to find information on how to build their own kites.
 
 ## _**Idea Proposal**_
-[Idea Proposal](https://github.com/paceuniversity/CS3892016team2/wiki/Ideal-Proposal)
+* [Idea Proposal](https://github.com/paceuniversity/CS3892016team2/wiki/Ideal-Proposal)
 
 ## _**Calendar**_
-[Calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York)
+* [Calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York)
 
 ## _**Product Backlog**_
-[Issues](https://github.com/paceuniversity/CS3892016team2/issues)
-
-[Google Docs Spreadsheet](https://docs.google.com/spreadsheets/d/1Arsn7rbqw94aZz50tv5LqOdCNWV-R8CJk4BVjpL6Bl8/edit?pref=2&pli=1#gid=1528932950)
-
-[Product Backlog Validation sketch](http://i.imgur.com/FPhogun.jpg)
+* [Issues](https://github.com/paceuniversity/CS3892016team2/issues)
+* [Google Docs Spreadsheet](https://docs.google.com/spreadsheets/d/1Arsn7rbqw94aZz50tv5LqOdCNWV-R8CJk4BVjpL6Bl8/edit?pref=2&pli=1#gid=1528932950)
+* [Product Backlog Validation sketch](http://i.imgur.com/FPhogun.jpg)
 
 ## _**Additional Information**_
-[Slack](https://cs3892016.slack.com/messages/team_2/)
-
-[Sketch (Version 1)](http://i.imgur.com/zbytCuS.jpg)
-
-Sketch (Version 2) - [image 1](http://i.imgur.com/lYyigGk.jpg) & [image 2](http://i.imgur.com/Kbntkxy.jpg)
-
-[VORD requirement elicitation](http://bit.ly/1UNzZB5)
-
-[Roman's Persona](http://i.imgur.com/sV2MSpX.jpg)
-
-[Scenarios](https://github.com/paceuniversity/CS3892016team2/wiki/Scenarios)
+* [Slack](https://cs3892016.slack.com/messages/team_2/)
+* [Sketch (Version 1)](http://i.imgur.com/zbytCuS.jpg)
+* Sketch (Version 2) - [image 1](http://i.imgur.com/lYyigGk.jpg) & [image 2](http://i.imgur.com/Kbntkxy.jpg)
+* [VORD requirement elicitation](http://bit.ly/1UNzZB5)
+* [Roman's Persona](http://i.imgur.com/sV2MSpX.jpg)
+* [Scenarios](https://github.com/paceuniversity/CS3892016team2/wiki/Scenarios)
 
 ## _**Architecture & Design**_
 *Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present*
 
 ## _**Content**_
-[Article & Video on Kite Flying](http://www.nytimes.com/2014/07/15/opinion/brazil-kite-fight.html?_r=0)
+* [Article & Video on Kite Flying](http://www.nytimes.com/2014/07/15/opinion/brazil-kite-fight.html?_r=0)
 
 ## _**Sprints**_
 * [Sprint 1](https://github.com/paceuniversity/CS3892016team2/wiki/Sprint-1)
-
 * [Sprint 2](https://github.com/paceuniversity/CS3892016team2/wiki/Sprint-2)
-
 * [Sprint 3](https://github.com/paceuniversity/CS3892016team2/wiki/Sprint-3)
 
 ## _**Process Desription**_
