@@ -45,32 +45,12 @@ Sketch (Version 2) - [image 1](http://i.imgur.com/lYyigGk.jpg) & [image 2](http:
 ## _**Content**_
 [Article & Video on Kite Flying](http://www.nytimes.com/2014/07/15/opinion/brazil-kite-fight.html?_r=0)
 
-## _**Sprint 1**_
-* Sprint Planning / Goal
-* Scrums  
- (Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted)
-* Demo & Retrospectives (the demo has a video)
-* Code (Link to the code. Be sure that all team members contribute to the code.)
-* Testing (Link to bug reports organized by sprint, Testing report)
-* Auditing (Red/orange/green status, Auditing report)
+## _**Sprints**_
+* [Sprint 1](https://github.com/paceuniversity/CS3892016team2/wiki/Sprint-1)
 
-## _**Sprint 2**_
-* Sprint Planning / Goal
-* Scrums  
- (Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted)
-* Demo & Retrospectives (the demo has a video)
-* Code (Link to the code. Be sure that all team members contribute to the code.)
-* Testing (Link to bug reports organized by sprint, Testing report)
-* Auditing (Red/orange/green status, Auditing report)
+* [Sprint 2](https://github.com/paceuniversity/CS3892016team2/wiki/Sprint-2)
 
-## _**Sprint 3**_
-* Sprint Planning / Goal
-* Scrums   
- (Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted)
-* Demo & Retrospectives (the demo has a video)
-* Code (Link to the code. Be sure that all team members contribute to the code.)
-* Testing (Link to bug reports organized by sprint, Testing report)
-* Auditing (Red/orange/green status, Auditing report)
+* [Sprint 3](https://github.com/paceuniversity/CS3892016team2/wiki/Sprint-3)
 
 ## _**Process Desription**_
 Reflection on the process used during the project *(to be done at the end of the semester)*
