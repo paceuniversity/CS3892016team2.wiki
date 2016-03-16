@@ -11,7 +11,7 @@
 | [Vinicius Covre](https://github.com/vinacovre) | Product Owner| viniassis@me.com |
 
 ## _**Short description of the app**_
-Meu Pipa is an app that allows the user to quickly and easily find groups kite fighting and then join them. They can do this by location to see where people are currently playing or planning on playing. They also will be able to find information on how to build their own kites.
+Meu Pipa is an app that allows the user to quickly and easily find kite championships and then join them. They can do this by location to see where people are currently playing or planning on playing. They also will be able to find information on how to build their own kites.
 
 ## _**Idea Proposal**_
 * [Idea Proposal](https://github.com/paceuniversity/CS3892016team2/wiki/Ideal-Proposal)
