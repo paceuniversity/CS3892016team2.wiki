@@ -5,3 +5,5 @@
 * Code (Link to the code. Be sure that all team members contribute to the code.)
 * Testing (Link to bug reports organized by sprint, Testing report)
 * Auditing (Red/orange/green status, Auditing report)
+
+https://docs.google.com/document/d/1kFsRNPGWcOIMSBgbvh52xmaB7MnbSgK-gM0YnIOCIqY/edit#
