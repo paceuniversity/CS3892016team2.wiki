@@ -1,1 +1,1 @@
-# scrum 1 (scrum on 3/28)
+# Scrum 1 (Scrum on 3/28)
