@@ -23,14 +23,13 @@ Meu Pipa is an app that allows the user to quickly and easily find kite champion
 * [Issues](https://github.com/paceuniversity/CS3892016team2/issues)
 * [Google Docs Spreadsheet](https://docs.google.com/spreadsheets/d/1Arsn7rbqw94aZz50tv5LqOdCNWV-R8CJk4BVjpL6Bl8/edit?pref=2&pli=1#gid=1528932950)
 * [Product Backlog Validation sketch](http://i.imgur.com/FPhogun.jpg)
-
-## _**Additional Information**_
-* [Slack](https://cs3892016.slack.com/messages/team_2/)
-* [Sketch (Version 1)](http://i.imgur.com/zbytCuS.jpg)
-* Sketch (Version 2) - [image 1](http://i.imgur.com/lYyigGk.jpg) & [image 2](http://i.imgur.com/Kbntkxy.jpg)
 * [VORD requirement elicitation](http://bit.ly/1UNzZB5)
 * [Roman's Persona](http://i.imgur.com/sV2MSpX.jpg)
 * [Scenarios](https://github.com/paceuniversity/CS3892016team2/wiki/Scenarios)
+
+## _**UX/UI**_
+* [Sketch (Version 1)](http://i.imgur.com/zbytCuS.jpg)
+* Sketch (Version 2) - [image 1](http://i.imgur.com/lYyigGk.jpg) & [image 2](http://i.imgur.com/Kbntkxy.jpg)
 
 ## _**Architecture & Design**_
 *Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present*
@@ -49,7 +48,7 @@ Meu Pipa is an app that allows the user to quickly and easily find kite champion
 Reflection on the process used during the project *(to be done at the end of the semester)*
 
 ## _**Communications**_
-To communicate, our team (in order) used Face-to-face/Class time, Slack, SMS, and email.
+To communicate, our team (in order) used Face-to-face/Class time, [Slack](https://cs3892016.slack.com/messages/team_2/), SMS, and email.
 
 ## _**Tools**_
 *List of all tools for the project organized by Project Management, Technical and Communications tools*  
