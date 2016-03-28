@@ -19,9 +19,15 @@ More Research, possibly an android tutorial on the android website, and if I hav
 Other classes/homework takes away my time
 
 ### Michael
-1.
-2.
-3.
+1. What did I accomplish since the last Scrum?
+Since the last scrum I did some courses emailed to me from proto.io in order to be able to build the prototype. I also began the prototype but it still has to be finalized. During today’s scrum I was able to resolve some issues that weren’t allowing me to communicate with my team appropriately through the use of Slack.
+
+2. What will I do until the next Scrum?
+Before the next scrum on Wednesday I will finalize the prototype to give my team direction during their development phase.
+
+3. What obstacles are impeding my progress?
+Currently I am unable to post on my teams’ GitHub page and this is definitely an issue that is having an effect in the documentation of my work. Aside from this it’s just the obstacle of time, my tasks on this sprint rely on some of my others team work so until then i will be waiting to commit code for the project. ​
+
 
 ### Ryan
 1. Did research on different Android Api frameworks such as GSON, JSON, Retrofit and EventBus. Also followed some Android tutorials to learn about how activities work and can communicate with one another. 
