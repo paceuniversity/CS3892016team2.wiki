@@ -56,6 +56,9 @@ Tools used so far are:
 * [POP](https://popapp.in/) (Prototyping on Paper) app
 * [Android Studio](http://developer.android.com/tools/studio/index.html)
 * [Google Docs](https://www.google.com/docs/about/)
-* [Imgur](http://imgur.com/)
-* [123RF](http://www.123rf.com/)
 * [Toggl](https://toggl.com/)
+* Images
+   * [Imgur](http://imgur.com/)
+   * [123RF](http://www.123rf.com/)
+   * [Icons Design](https://design.google.com/icons/)
+   * [Clipart](https://openclipart.org/)
