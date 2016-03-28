@@ -30,7 +30,8 @@ Meu Pipa is an app that allows the user to quickly and easily find kite champion
 ## _**UX/UI**_
 ### **Sketches**
 * [v. 1.0] : [image](http://i.imgur.com/zbytCuS.jpg)
-* [v. 1.1] : [image 1](http://i.imgur.com/lYyigGk.jpg) & [image 2](http://i.imgur.com/Kbntkxy.jpg)  
+* [v. 1.1] : [image 1](http://i.imgur.com/lYyigGk.jpg) & [image 2](http://i.imgur.com/Kbntkxy.jpg)
+
 ### **Prototype**
 * [v. 1.0] : [Album](http://imgur.com/a/8eXBd)
 
