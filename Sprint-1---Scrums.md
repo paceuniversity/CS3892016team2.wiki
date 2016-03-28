@@ -8,7 +8,7 @@
 2. What will I do until the next Scrum?
 3. What obstacles are impeding my progress?
 
-_# Scrum 1 (Scrum on 3/28)_
+# _Scrum 1 (Scrum on 3/28)_
 
 ### Christian
 1.
