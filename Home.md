@@ -53,8 +53,9 @@ To communicate, our team (in order) used Face-to-face/Class time, [Slack](https:
 ## _**Tools**_
 *List of all tools for the project organized by Project Management, Technical and Communications tools*  
 Tools used so far are:  
-* POP (Prototyping on Paper) app
-* Android Studio
-* Google Docs
-* Imgur
+* [POP](https://popapp.in/) (Prototyping on Paper) app
+* [Android Studio](http://developer.android.com/tools/studio/index.html)
+* [Google Docs](https://www.google.com/docs/about/)
+* [Imgur](http://imgur.com/)
 * [123RF](http://www.123rf.com/)
+*[Toggl](https://toggl.com/)
