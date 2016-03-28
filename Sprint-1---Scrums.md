@@ -26,6 +26,6 @@
 3.
 
 ### Vinicius
-1.
-2.
-3.
+1. Maintenance of the wiki, setting up environment (git and SDK), learning Android development.
+2. Keep learning Android development and also start working on the tasks
+3. The little knowledge I have in developing Android.
