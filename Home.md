@@ -58,4 +58,4 @@ Tools used so far are:
 * [Google Docs](https://www.google.com/docs/about/)
 * [Imgur](http://imgur.com/)
 * [123RF](http://www.123rf.com/)
-*[Toggl](https://toggl.com/)
+* [Toggl](https://toggl.com/)
