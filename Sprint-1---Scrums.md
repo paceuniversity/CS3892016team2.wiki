@@ -24,9 +24,9 @@ Other classes/homework takes away my time
 3.
 
 ### Ryan
-1.
-2.
-3.
+1. Did research on different Android Api frameworks such as GSON, JSON, Retrofit and EventBus. Also followed some Android tutorials to learn about how activities work and can communicate with one another. 
+2. Follow more Android Tutorials to learn more advanced frameworks for some harder functionality implementations, create a basic layout for viewing the event pages, also implement the task of grabbing information from the login and create a user page, and display this information on the main page. 
+3. Have to do a lot of research on how specific things work in android, and other classes requiring my attention. 
 
 ### Vinicius
 1. Maintenance of the wiki, setting up environment (git and SDK), learning Android development.
