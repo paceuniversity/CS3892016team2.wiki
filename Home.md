@@ -28,11 +28,11 @@ Meu Pipa is an app that allows the user to quickly and easily find kite champion
 * [Scenarios](https://github.com/paceuniversity/CS3892016team2/wiki/Scenarios)
 
 ## _**UX/UI**_
-* [Sketch (Version 1)](http://i.imgur.com/zbytCuS.jpg)
-* Sketch (Version 2) - [image 1](http://i.imgur.com/lYyigGk.jpg) & [image 2](http://i.imgur.com/Kbntkxy.jpg)
-
-## _**Architecture & Design**_
-*Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present*
+### **Sketches**
+* [v. 1.0](http://i.imgur.com/zbytCuS.jpg)
+* [v. 1.1] : [image 1](http://i.imgur.com/lYyigGk.jpg) & [image 2](http://i.imgur.com/Kbntkxy.jpg)
+### **Prototype**
+* [v. 1.0] : [Album](http://imgur.com/a/8eXBd)
 
 ## _**Content**_
 * [Article & Video on Kite Flying](http://www.nytimes.com/2014/07/15/opinion/brazil-kite-fight.html?_r=0)
