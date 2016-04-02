@@ -3,7 +3,7 @@
 2. What will I do until the next Scrum?
 3. What obstacles are impeding my progress?
 
-# _Scrum 1 (Scrum on 3/30)_
+# _Scrum 2 (Scrum on 3/30)_
 
 ### Christian
 1. I wasn't able to do anything but research since last scrum
