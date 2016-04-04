@@ -1,8 +1,3 @@
-## 3 Daily Scrum Questions
-1. What did I accomplish yesterday?
-2. What will I do today?
-3. What obstacles are impeding my progress?
-
 ## 3 Scrum Questions
 1. What did I accomplish since the last Scrum?
 2. What will I do until the next Scrum?
