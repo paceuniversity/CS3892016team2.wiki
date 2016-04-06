@@ -1,4 +1,8 @@
-* Sprint Planning / Goal
+# Sprint Planning
+
+## Goal
+
+
 * Scrums  
  (Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted)
 * Demo & Retrospectives (the demo has a video)
