@@ -27,17 +27,11 @@
 
 ## Scrum (04/18)
 
-### Christian
-
-***
+#### Christian
 
 ### Michael
 
-***
-
 ### Ryan
-
-***
 
 ### Vinicius
 
