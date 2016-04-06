@@ -29,11 +29,11 @@
 
 #### Christian
 
-### Michael
+#### Michael
 
-### Ryan
+#### Ryan
 
-### Vinicius
+#### Vinicius
 
 ## Scrum (04/20)
 
