@@ -9,28 +9,18 @@
    * After Saving Championship Page - 2h - Vinicius
 
 * US13 - Edit Championship
+   * Edit Championship Button - 2h - Michael
+   * Editable Championship Fields - 3h - Michael
 
 * US15 - Cancel Championship
+   * Cancel/Delete Championship - 2h - Michael
 
 * US16 - Look for an Championship (based on location)
+   * Show Championships On Search Field - 2h - Christian
+   * Structure Behind Searching - 3h - Ryan
 
 * US17 - View Championships
+   * Clickable Championships - 30min - Christian
+   * User Buttons In Championship Page - 1h - Christian & Ryan
 
-* Scrums  
- (Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted)
-* Demo & Retrospectives (the demo has a video)
-* Code (Link to the code. Be sure that all team members contribute to the code.)
-* Testing (Link to bug reports organized by sprint, Testing report)
-* Auditing (Red/orange/green status, Auditing report)
-
-Sprint 2 Planning
-
-Goal/User Stories to implement in Sprint 2
-US x
-US x
-US x
-US x
-US x
-
-Task Breakdown of User Stories
-High Priority
+## Demo & Retrospectives (the demo has a video)
