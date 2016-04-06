@@ -23,6 +23,17 @@
    * Clickable Championships - 30min - Christian
    * User Buttons In Championship Page - 1h - Christian & Ryan
 
+# Scrums
+
+## Scrum (04/18)
+
+### Christian
+### Michael
+### Ryan
+### Vinicius
+
+## Scrum (04/20)
+
 # Demo & Retrospective
 
 # BurnDown Chart
