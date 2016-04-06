@@ -38,6 +38,9 @@ Meu Pipa is an app that allows the user to quickly and easily find kite champion
 ## _**Content**_
 * [Article & Video on Kite Flying](http://www.nytimes.com/2014/07/15/opinion/brazil-kite-fight.html?_r=0)
 
+## _**Demo**_
+* [Youtube Video](https://www.youtube.com/watch?v=u-5ezTnDjZg)
+
 ## _**Sprints**_
 * [Sprint 1](https://docs.google.com/document/d/1kFsRNPGWcOIMSBgbvh52xmaB7MnbSgK-gM0YnIOCIqY/edit?usp=sharing)
     * [Scrum 1](https://github.com/paceuniversity/CS3892016team2/wiki/Sprint-1---Scrums)
