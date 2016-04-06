@@ -5,3 +5,15 @@
 * Code (Link to the code. Be sure that all team members contribute to the code.)
 * Testing (Link to bug reports organized by sprint, Testing report)
 * Auditing (Red/orange/green status, Auditing report)
+
+Sprint 2 Planning
+
+Goal/User Stories to implement in Sprint 2
+US x
+US x
+US x
+US x
+US x
+
+Task Breakdown of User Stories
+High Priority
