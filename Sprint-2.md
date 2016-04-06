@@ -2,6 +2,19 @@
 
 ## Goal
 
+* US12 - Create Championships
+   * Radio Buttons When Creating Championships - 3h - Vinicius
+   * Creating Championship page - 5h - Vinicius
+   * Add Championship to Championship list - 2h - Vinicius
+   * After Saving Championship Page - 2h - Vinicius
+
+* US13 - Edit Championship
+
+* US15 - Cancel Championship
+
+* US16 - Look for an Championship (based on location)
+
+* US17 - View Championships
 
 * Scrums  
  (Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted)
