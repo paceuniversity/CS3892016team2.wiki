@@ -26,7 +26,7 @@ Meu Pipa is an app that allows the user to quickly and easily find kite champion
 * [Roman's Persona](http://i.imgur.com/sV2MSpX.jpg)
 * [Scenarios](https://github.com/paceuniversity/CS3892016team2/wiki/Scenarios)
 
-## _**UX/UI**_
+## _**Architecture & Design**_
 ### **Sketches**
 * [v. 1.0] : [image](http://i.imgur.com/zbytCuS.jpg)
 * [v. 1.1] : [image 1](http://i.imgur.com/lYyigGk.jpg) & [image 2](http://i.imgur.com/Kbntkxy.jpg)
