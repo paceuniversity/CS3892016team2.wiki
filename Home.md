@@ -64,4 +64,5 @@ Tools used so far are:
    * [Imgur](http://imgur.com/)
    * [123RF](http://www.123rf.com/)
    * [Icons Design](https://design.google.com/icons/)
+   * [Iconfinder](https://www.iconfinder.com/)
    * [Clipart](https://openclipart.org/)
