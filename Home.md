@@ -1,6 +1,8 @@
 # **Meu Pipa**
 ***
-## _**Team Members**_
+Meu Pipa is an app that allows the user to quickly and easily find kite championships and then join them. They can do this by location to see where people are currently playing or planning on playing. They also will be able to find information on how to build their own kites.
+
+## _**Meet the Team**_
 ![Team 2 Members](http://i.imgur.com/0mWoL4Y.jpg?1)
 
 | Names | Role | Email |
@@ -9,9 +11,6 @@
 | [Michael Rodriguez](https://github.com/msr23) | Developer | mr33701n@pace.edu |
 | [Ryan Faranda](https://github.com/Ryan-Faranda) | Developer | ryan.faranda3@gmail.com |
 | [Vinicius Covre](https://github.com/vinacovre) | Product Owner| viniassis@me.com |
-
-## _**Short description of the app**_
-Meu Pipa is an app that allows the user to quickly and easily find kite championships and then join them. They can do this by location to see where people are currently playing or planning on playing. They also will be able to find information on how to build their own kites.
 
 ## _**Idea Proposal**_
 * [Idea Proposal](https://github.com/paceuniversity/CS3892016team2/wiki/Ideal-Proposal)
@@ -34,6 +33,7 @@ Meu Pipa is an app that allows the user to quickly and easily find kite champion
 
 ### **Prototype**
 * [v. 1.0] : [Album](http://imgur.com/a/8eXBd)
+
 
 ## _**Content**_
 * [Article & Video on Kite Flying](http://www.nytimes.com/2014/07/15/opinion/brazil-kite-fight.html?_r=0)
