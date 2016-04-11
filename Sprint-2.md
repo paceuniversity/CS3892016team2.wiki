@@ -27,6 +27,7 @@
 1. What did I accomplish since the last Scrum?
 2. What will I do until the next Scrum?
 3. What obstacles are impeding my progress?
+
 # Scrums
 
 ## Scrum (04/11)
