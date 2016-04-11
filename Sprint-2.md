@@ -37,6 +37,9 @@
 #### Ryan
 
 #### Vinicius
+1. I could create a whole new app but with tabs structured. Also, I added icons on each tab in a way that you can swipe between Home, Championships, Groups and Tutorial (to build kites) pages. Also, the tasks of Creating championship page and the radio buttons for selecting championship were al implemented by me (it took around 12h to do all of this, as I don't really know deeply Android).
+2. I will try to Make the Action Bars change title according to tab just to have only the icon in each tab. Also, I intend to do the design for homepage.
+3. The little knowledge of Android and also the dependency on other's tasks.
 
 ## Scrum (04/14)
 #### Christian
