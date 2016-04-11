@@ -25,6 +25,24 @@
 
 # Scrums
 
+## Scrum (04/11)
+#### Christian
+
+#### Michael
+
+#### Ryan
+
+#### Vinicius
+
+## Scrum (04/14)
+#### Christian
+
+#### Michael
+
+#### Ryan
+
+#### Vinicius
+
 ## Scrum (04/18)
 
 #### Christian
@@ -36,6 +54,13 @@
 #### Vinicius
 
 ## Scrum (04/20)
+#### Christian
+
+#### Michael
+
+#### Ryan
+
+#### Vinicius
 
 # Demo & Retrospective
 
