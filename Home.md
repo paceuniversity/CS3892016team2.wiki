@@ -27,9 +27,17 @@ Meu Pipa is an app that allows the user to quickly and easily find kite champion
 * [Scenarios](https://github.com/paceuniversity/CS3892016team2/wiki/Scenarios)
 
 ## _**Architecture & Design**_
+* Firebase Database: This is a cloud base database that allows for the serialization and deserialization of java objects in an easy matter. 
+* Create Championship Activity: Contains all the input information from the user, this information is also passed to the Championship object, so that the object can be passed directly to the Firebase database.
+* Championship Object: Contains the following values: Id, Name, Creator(which is manual since no user profile is being built), Location, Time, Date, Type of Championship, List of Players that belong to the championship in the form of an array list of type Player. Contains getter and setter methods, and a toString method.
+* Player Object: Contains the following values: Id, Name, Player Skill. Contains getter and setter methods and a toString method
+* View Championship Activity: Pulls the data from the Database and displays the data in the view Championship activity in an organizable view
+* Search Championships Activity: Default shows all Championship names in a list view, where the names are click able and pushes to the View Championship Activity. You can also do specific searches to each data type of the Championship class. 
+* Groups are to be implemented in the same way, and will be updated when the groups are implemented. 
 ### **Sketches**
 * [v. 1.0] : [image](http://i.imgur.com/zbytCuS.jpg)
 * [v. 1.1] : [image 1](http://i.imgur.com/lYyigGk.jpg) & [image 2](http://i.imgur.com/Kbntkxy.jpg)
+
 
 ### **Prototype**
 * [v. 1.0] : [Album](http://imgur.com/a/8eXBd)
