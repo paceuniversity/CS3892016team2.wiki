@@ -34,6 +34,7 @@ Meu Pipa is an app that allows the user to quickly and easily find kite champion
 * View Championship Activity: Pulls the data from the Database and displays the data in the view Championship activity in an organizable view
 * Search Championships Activity: Default shows all Championship names in a list view, where the names are click able and pushes to the View Championship Activity. You can also do specific searches to each data type of the Championship class. 
 * Groups are to be implemented in the same way, and will be updated when the groups are implemented. 
+
 ### **Sketches**
 * [v. 1.0] : [image](http://i.imgur.com/zbytCuS.jpg)
 * [v. 1.1] : [image 1](http://i.imgur.com/lYyigGk.jpg) & [image 2](http://i.imgur.com/Kbntkxy.jpg)
