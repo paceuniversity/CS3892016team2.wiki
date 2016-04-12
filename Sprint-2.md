@@ -36,6 +36,9 @@
 #### Michael
 
 #### Ryan
+1. I created the championship and player data object. I also set up the forum for the create championship page, and set up the activity for create a championship, this activity pushes the data from the forum to a firebase database.
+2. I will migrate my progress to Vinicius new app, and will set up the view championship page, generating a page of all the championship names and have those names click-able.
+3.My laptop is the worst and cant run android emulator, so I had to enable developer options on android. I have not had any other problems in this sprint, besides some issues with relative layout.
 
 #### Vinicius
 1. I could create a whole new app but with tabs structured. Also, I added icons on each tab in a way that you can swipe between Home, Championships, Groups and Tutorial (to build kites) pages. Also, the tasks of Creating championship page and the radio buttons for selecting championship were al implemented by me (it took around 12h to do all of this, as I don't really know deeply Android).
