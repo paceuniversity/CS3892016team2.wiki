@@ -51,10 +51,14 @@
 #### Michael
 
 #### Ryan
-* 1. I was able to implement the database to our old version of the project, I also changed the Add championship page on the new version of the project.
-* 2. I am currently implementing the database to the new project, I just have to redo the listeners and then rewrite the sendmessage() method, After this is complete over the weekend I will create a page to fill with the names of each championship where the names link to a second page that gets filled with the information from the database pertaining to that specific championship.
-* 3. I am having issues with the version control of Android Studio, the gradle keeps breaking on itself and is having issues with recgonizing symbols, in both the import section and in the method boddies using these imports.
+1. I was able to implement the database to our old version of the project, I also changed the Add championship page on the new version of the project.
+2. I am currently implementing the database to the new project, I just have to redo the listeners and then rewrite the sendmessage() method, After this is complete over the weekend I will create a page to fill with the names of each championship where the names link to a second page that gets filled with the information from the database pertaining to that specific championship.
+3. I am having issues with the version control of Android Studio, the gradle keeps breaking on itself and is having issues with recgonizing symbols, in both the import section and in the method boddies using these imports.
+
 #### Vinicius
+1. Intensive studying on solving Android Studio bugs and on creating a rounded Image View (no success).
+2. Work on the profile page in order to have the skeleton of it.
+3. Monday and Tuesday tests, Android Studio bugs (taking me a lot of time), and also the little knowledge of Android Development.
 
 ## Scrum (04/18)
 
