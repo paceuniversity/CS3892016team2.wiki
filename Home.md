@@ -75,3 +75,7 @@ Tools used so far are:
    * [Icons Design](https://design.google.com/icons/)
    * [Iconfinder](https://www.iconfinder.com/)
    * [Clipart](https://openclipart.org/)
+* Project Development
+    * Android Studio
+* Project MAnagement
+    * [GitHub](https://github.com/)
