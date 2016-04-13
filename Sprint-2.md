@@ -32,6 +32,9 @@
 
 ## Scrum (04/11)
 #### Christian
+1. I have begun research for adding a search bar
+2. I won't have time to work on it by next scrum
+3. I have other classes that take priority; I have assigned myself time for the following scrum
 
 #### Michael
 
@@ -47,6 +50,9 @@
 
 ## Scrum (04/13)
 #### Christian
+1. I have done further research on search
+2. I have not implemented or worked on anything since last scrum because of other classes/ class work
+3. Other projects/due dates/ tests are in my way. I've set myself time this weekend to work on this and implement my parts.
 
 #### Michael
 
