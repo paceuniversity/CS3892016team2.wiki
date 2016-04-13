@@ -45,13 +45,15 @@
 2. I will try to Make the Action Bars change title according to tab just to have only the icon in each tab. Also, I intend to do the design for homepage.
 3. The little knowledge of Android and also the dependency on other's tasks. Also, I have some impediments due to Tests I have on Monday (today) and Tuesday.
 
-## Scrum (04/14)
+## Scrum (04/13)
 #### Christian
 
 #### Michael
 
 #### Ryan
-
+* 1. I was able to implement the database to our old version of the project, I also changed the Add championship page on the new version of the project.
+* 2. I am currently implementing the database to the new project, I just have to redo the listeners and then rewrite the sendmessage() method, After this is complete over the weekend I will create a page to fill with the names of each championship where the names link to a second page that gets filled with the information from the database pertaining to that specific championship.
+* 3. I am having issues with the version control of Android Studio, the gradle keeps breaking on itself and is having issues with recgonizing symbols, in both the import section and in the method boddies using these imports.
 #### Vinicius
 
 ## Scrum (04/18)
