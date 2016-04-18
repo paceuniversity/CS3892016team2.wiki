@@ -73,7 +73,9 @@
 #### Michael
 
 #### Ryan
-
+ 1. Did a lot of work and spent a lot of time trying to solve bugs with my android studio and projects on android studio. I also implemented the database functionality and championship information is pushed to the firebase with the use of serializing data objects. 
+2. I am working on deserializing the information from a specific championship from the firebase and displaying the information on an appropriate championship type page.
+3. I was having issues with my android studio project with libraries and indexing. All important imports were giving unrecongizable symbol errors and no fix would work. A new project was commited and this seems to fix my issues
 #### Vinicius
 
 ## Scrum (04/20)
