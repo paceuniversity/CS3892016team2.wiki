@@ -3,6 +3,15 @@
 ## Goal
 
 * US12 - Create Championships
+* US37 - Map view on championship page
+* US15 - Cancel Championship
+* US36 - Implement Firebase for championships data storage
+* US17 - View Championships
+* US0 - UI Layout
+
+## Tasks
+
+* US12 - Create Championships
    * Radio Buttons When Creating Championships - 3h - Vinicius
    * Creating Championship page - 5h - Vinicius
    * Add Championship to Championship list - 2h - Vinicius
