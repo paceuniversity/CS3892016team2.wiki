@@ -6,22 +6,29 @@
    * Radio Buttons When Creating Championships - 3h - Vinicius
    * Creating Championship page - 5h - Vinicius
    * Add Championship to Championship list - 2h - Vinicius
+   * Fix Add Championship button location (xml) - 30m - Vinicius
    * After Saving Championship Page - 2h - Vinicius
 
-* US13 - Edit Championship
+* US37 - Map view on championship page
    * Edit Championship Button - 2h - Michael
    * Editable Championship Fields - 3h - Michael
 
 * US15 - Cancel Championship
    * Cancel/Delete Championship - 2h - Michael
 
-* US16 - Look for an Championship (based on location)
-   * Show Championships On Search Field - 2h - Christian
-   * Structure Behind Searching - 3h - Ryan
+* US36 - Implement Firebase for championships data storage
+   * Viewing the added championships - 5h - Ryan and Christian
 
 * US17 - View Championships
    * Clickable Championships - 30min - Christian
    * User Buttons In Championship Page - 1h - Christian & Ryan
+
+* US0 - UI Layout (work while other group members do the Championship stuff)
+   * Icons fot he app (app icon, tabbed menus icons, medals images) - 1h
+   * Create a profile (home) page template - Vinicius - 3h
+      * Rounded profile picture - 1h
+   * Create the "About" page in the ActionBar (more options icon) - Vinicius - 2h
+   * Make links open in Browser - Vinicius - 1.5h
 
 ## 3 Scrum Questions
 1. What did I accomplish since the last Scrum?
