@@ -54,6 +54,7 @@ Meu Pipa is an app that allows the user to quickly and easily find kite champion
     * [Retrospective] (https://docs.google.com/document/d/1RH5Am7IaH9OarScg6jP5pW9mblXcubr6LLm7ixCYEq8/edit)
     * [Sprint 1 Burndown Chart](https://docs.google.com/spreadsheets/d/1afMfFj4oOIY3sb4IkXSodgb4ANjW2vPJVuhpGh8pe0g/edit#gid=35396888)
 * [Sprint 2](https://github.com/paceuniversity/CS3892016team2/wiki/Sprint-2)
+    * [Retrospective] (https://docs.google.com/document/d/18ArWp3Y2XryS3HtlxN9ifiDaD2lsUrGtkQynUMvBx1k/edit)
 * [Sprint 3](https://github.com/paceuniversity/CS3892016team2/wiki/Sprint-3)
 
 ## _**Process Desription**_
