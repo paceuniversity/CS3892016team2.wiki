@@ -20,7 +20,6 @@
 
 * US37 - Map view on championship page
    * Edit Championship Button - 2h - Michael
-   * Editable Championship Fields - 3h - Michael
 
 * US15 - Cancel Championship
    * Cancel/Delete Championship - 2h - Michael
