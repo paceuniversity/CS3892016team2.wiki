@@ -50,12 +50,13 @@ Meu Pipa is an app that allows the user to quickly and easily find kite champion
 ## _**Sprints**_
 * [Sprint 1](https://docs.google.com/document/d/1kFsRNPGWcOIMSBgbvh52xmaB7MnbSgK-gM0YnIOCIqY/edit?usp=sharing)
     * [Sprint Planning](https://docs.google.com/document/d/1kFsRNPGWcOIMSBgbvh52xmaB7MnbSgK-gM0YnIOCIqY/edit?usp=sharing)
-    * [Scrums](https://github.com/paceuniversity/CS3892016team2/wiki/Sprint-1---Scrums)
     * [Retrospective] (https://docs.google.com/document/d/1RH5Am7IaH9OarScg6jP5pW9mblXcubr6LLm7ixCYEq8/edit)
-    * [Sprint 1 Burndown Chart](https://docs.google.com/spreadsheets/d/1afMfFj4oOIY3sb4IkXSodgb4ANjW2vPJVuhpGh8pe0g/edit#gid=35396888)  
+    * [Sprint 1 Burndown Chart](https://docs.google.com/spreadsheets/d/1afMfFj4oOIY3sb4IkXSodgb4ANjW2vPJVuhpGh8pe0g/edit#gid=35396888)
+    * [Demo](https://www.youtube.com/watch?v=u-5ezTnDjZg)
 * [Sprint 2](https://github.com/paceuniversity/CS3892016team2/wiki/Sprint-2)
     * [Retrospective] (https://docs.google.com/document/d/18ArWp3Y2XryS3HtlxN9ifiDaD2lsUrGtkQynUMvBx1k/edit)
-    * [Sprint 2 Burndown Chart](https://docs.google.com/spreadsheets/d/1xg7LZLr7Ycz81SMLMgQdz67uqI0To7f7zazsYG-odhM/edit?usp=sharing)  
+    * [Sprint 2 Burndown Chart](https://docs.google.com/spreadsheets/d/1xg7LZLr7Ycz81SMLMgQdz67uqI0To7f7zazsYG-odhM/edit?usp=sharing)
+    * [Demo] (https://youtu.be/m9YlUPa7gQw)
 * [Sprint 3](https://github.com/paceuniversity/CS3892016team2/wiki/Sprint-3)
 
 ## _**Process Desription**_
