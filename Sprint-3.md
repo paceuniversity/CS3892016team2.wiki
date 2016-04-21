@@ -13,9 +13,8 @@
 ## Tasks
 
 * US0 - UI Layout
-   * 
-   * 
-   * 
+   * Contact page in the overflow icon - Vinicius - 2h
+   * Loading page showing info about what the app is - ? - 4h
 * US11 - Ads for not using cutting wax
 * US11 - Tutorial for building kites
    * Create tutorial fragment with information of how to build your own kite in at least two different ways - 8h - Vinicius
