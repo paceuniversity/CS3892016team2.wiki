@@ -1,7 +1,26 @@
-* Sprint Planning / Goal
-* Scrums   
- (Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted)
-* Demo & Retrospectives (the demo has a video)
-* Code (Link to the code. Be sure that all team members contribute to the code.)
-* Testing (Link to bug reports organized by sprint, Testing report)
-* Auditing (Red/orange/green status, Auditing report)
+# Sprint Planning
+
+## Goal
+
+* US0 - UI Layout
+* US11 - Ads for not using cutting wax
+* US11 - Tutorial for building kites
+* US12 - Create Championships
+* US17 - View Championships
+* US36 - Implement Firebase for championships data storage
+* US37 - Map with pinpoints for Championships
+
+## Tasks
+
+* US0 - UI Layout
+   * 
+   * 
+   * 
+* US11 - Ads for not using cutting wax
+* US11 - Tutorial for building kites
+   * Create tutorial fragment with information of how to build your own kite in at least two different ways - 8h - Vinicius
+   * Insert videos (if possible, play them inside the app) - 2h - Vinicius
+* US12 - Create Championships
+* US17 - View Championships
+* US36 - Implement Firebase for championships data storage
+* US37 - Map with pinpoints for Championships
