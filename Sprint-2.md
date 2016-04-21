@@ -84,6 +84,9 @@
 ## Scrum (04/18)
 
 #### Christian
+1. I had to update myself on what had been added to the app and I started some research
+2. I will complete the list view for the data
+3. My own slacking is taking an effect; I need to push myself more to develop the work ethic I desire
 
 #### Michael
 
@@ -99,6 +102,9 @@
 
 ## Scrum (04/20)
 #### Christian
+1. Worked on reading data from Firebase
+2. I will finish the List View that displays the title/location of events from Database
+3. What impeded me was I had to learn what Ryan had done already before I could work, so I spent long hours understanding what he'd done and what the goal was 
 
 #### Michael
 
