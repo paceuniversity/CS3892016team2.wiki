@@ -15,7 +15,7 @@
 * US0 - UI Layout
    * Bring a 'Look and Feel' to the app that makes app usage fun and intuitive - Vinicius - 4h
    * Contact page in the overflow icon - Vinicius - 2h
-   * Loading page showing info about what the app is - ? - 4h
+   * Loading page showing info about what the app is - Vinicius - 4h
 * US11 - Ads for not using cutting wax
    * Insert in the tutorial fragment a space for ads that incentivate people not to use cutting wax - Vinicius - 30m
 * US11 - Tutorial for building kites
