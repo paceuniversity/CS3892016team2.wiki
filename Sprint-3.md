@@ -51,9 +51,9 @@
 3.
 
 #### Ryan
-1. 
-2. 
-3. 
+1. Since last scrum I was able to figure out the logic for searching and pulling specific information from firebase database, there are still some functionality things to implement which will be my focus till the end of the sprint. I also made good leeway on displaying all Championships on the championship fragment, name and location are the desired display on the list view.  
+2. I will finish implementing the list view in the championship fragment by Wednesday, and then I will have a clickable link on each name that will display full championship information.
+3. My issues are logical related issues with Android. An example can be that for the list view it requires text view id, and I am having issues figuring out where the lines of code to dedicate the text view would go.
 
 #### Vinicius
 1.
