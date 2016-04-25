@@ -56,9 +56,9 @@
 3. My issues are logical related issues with Android. An example can be that for the list view it requires text view id, and I am having issues figuring out where the lines of code to dedicate the text view would go.
 
 #### Vinicius
-1.
-2. 
-3. 
+1. I could implement, refine and finalize the splash screen. Also, I removed the "groups" tab because we won't be able to implement groups for our final demo. In addition, I implemented some UX issues such as colors of the app, portrait-oriented app and so on.
+2. I want to start working in the tutorial page (at least insert ads for not using cutting wax)
+3. Most of the time is spent in research. Also, other subjects projects.
 
 ## Scrum (04/27)
 #### Christian
