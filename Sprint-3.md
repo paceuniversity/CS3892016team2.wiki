@@ -77,9 +77,9 @@
 3. 
 
 #### Vinicius
-1.
-2. 
-3. 
+1. I changed the icon of the app in a way that it looks more Brazilian. Also, the whole design (colors) of the app was changed in a way for the user to have the best experience and a great view of the app. I also started working on the background image of the tutorials page.
+2. Start working on the content of the tutorial page.
+3. Most of the time is spent in research. Also, other subjects projects.
 
 ## Scrum (05/02)
 #### Christian
@@ -98,9 +98,9 @@
 3. 
 
 #### Vinicius
-1.
-2. 
-3. 
+1. I finished the Tutorial fragment in a way that the app shows a step by step of how to create your own kite. All the code of the fragment is inside a scroll view making the page fit in any Android device.
+2. Focus on the presentation of the final demo and help the other team members in their tasks since  all my tasks were implemented.
+3. Lack of time due to the finals.
 
 ## Scrum (05/04)
 #### Christian
