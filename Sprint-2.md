@@ -52,7 +52,9 @@
 3. I have other classes that take priority; I have assigned myself time for the following scrum
 
 #### Michael
-
+1. I began toying with the map view in a seperate project to get a feel for the functions. I managed to create a simple hello Map map view seperately. 
+2. I will be away for the week so I won't be able to work on the app for the week.
+3. Problems with Android studio finding my sdk and needing updates has been impeding my progress significantly. When i go in to work it takes me nearly 45 minutes simply to begin writing. 
 #### Ryan
 1. I created the championship and player data object. I also set up the forum for the create championship page, and set up the activity for create a championship, this activity pushes the data from the forum to a firebase database.
 2. I will migrate my progress to Vinicius new app, and will set up the view championship page, generating a page of all the championship names and have those names click-able.
@@ -70,7 +72,9 @@
 3. Other projects/due dates/ tests are in my way. I've set myself time this weekend to work on this and implement my parts.
 
 #### Michael
-
+1. I have not worked on the application since the last scrum since I was on a trip to california for an event and a potential job interview.
+2.For the next scrum im hoping to keep adding functions to the seperate map view so that i can pair it with the application. 
+3.One of my user stories is to edit/delete championship but lack of communication and understanding of the database won't allow me to progress on this end. It seems more has to be implemented to the Firebase code before this can get done.
 #### Ryan
 1. I was able to implement the database to our old version of the project, I also changed the Add championship page on the new version of the project.
 2. I am currently implementing the database to the new project, I just have to redo the listeners and then rewrite the sendmessage() method, After this is complete over the weekend I will create a page to fill with the names of each championship where the names link to a second page that gets filled with the information from the database pertaining to that specific championship.
@@ -89,7 +93,9 @@
 3. My own slacking is taking an effect; I need to push myself more to develop the work ethic I desire
 
 #### Michael
-
+1. After being away for a while I was playing catch up with my team seeing where i could insert myself in the development process.
+2.Before the next scrum i will implement the map into the championship view and also implement the basic functionalities that have been appended to it. I also have begun starting to understand the firebase code that we have on the application such that i can begin working with it. 
+3. I've found that pulling and pushing back into firebase is a task that is not considered a beginner task which i will consider myself with the database. This will make editing championship a difficult task, also since we have been discussing that we won't implement user profiles there won't be a championship "admin" to edit championships.
 #### Ryan
 1. Did a lot of work and spent a lot of time trying to solve bugs with my android studio and projects on android studio. I also implemented the database functionality and championship information is pushed to the firebase with the use of serializing data objects. 
 2. I am working on deserializing the information from a specific championship from the firebase and displaying the information on an appropriate championship type page.
@@ -107,6 +113,9 @@
 3. What impeded me was I had to learn what Ryan had done already before I could work, so I spent long hours understanding what he'd done and what the goal was 
 
 #### Michael
+1. Spent a lot of time trying to copy the map code into the main project. Since the application consists of mainly fragments i have found that inputting a fragment within a fragment is not too simple. 
+2. Do more research to try to overcome all of the errors that are coming up along the way of working on the main project.
+3. The map code was having a lot of problems with the firebase compiles. This error was detrimental to my progress for this sprint since i was unable to upload my work from the sprint since it broke the program. I'll have to find out what the problem is or seek the help of a tutor.
 
 #### Ryan
 
