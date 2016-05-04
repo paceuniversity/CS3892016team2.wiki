@@ -46,9 +46,9 @@
 3. 
 
 #### Michael
-1.
-2.
-3.
+1. Since the last scrum i have spent time working on layout changes for the application in order to begin preparing it for final presentation.
+2. It feels like theres a lot left to do so definitely a lot, this project will probably be my only priority until the end of this sprint.
+3. Version controlling has been difficult, pressure has been put on as we realize that we have a lot left to add and as the semester comes to a close the course load for all classes gets significantly harder to balance.
 
 #### Ryan
 1. Since last scrum I was able to figure out the logic for searching and pulling specific information from firebase database, there are still some functionality things to implement which will be my focus till the end of the sprint. I also made good leeway on displaying all Championships on the championship fragment, name and location are the desired display on the list view.  
@@ -67,7 +67,7 @@
 3. 
 
 #### Michael
-1.
+1. Since the last scrum i sought help for the map fragment within the championship fragment problem. With the help of a tutor we were able to overcome the errors between firebase and the google dependencies. 
 2.
 3.
 
