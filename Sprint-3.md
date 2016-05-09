@@ -41,9 +41,9 @@
 
 ## Scrum (04/25)
 #### Christian
-1. 
-2. 
-3. 
+1. In this scrum I worked more on pulling to list view with Ryan
+2. Finishing the UI of the List View and coming up with a better way to display needed info
+3. Learning more on how firebase interconnects
 
 #### Michael
 1. Since the last scrum i have spent time working on layout changes for the application in order to begin preparing it for final presentation.
@@ -62,9 +62,9 @@
 
 ## Scrum (04/27)
 #### Christian
-1. 
-2. 
-3. 
+1. Did not have time due to other coursework 
+2. Will finish pulling data to listview and having each cell clickable
+3. Learning more the code Ryan set up for firebase
 
 #### Michael
 1. Since the last scrum i sought help for the map fragment within the championship fragment problem. With the help of a tutor we were able to overcome the errors between firebase and the google dependencies. 
@@ -83,9 +83,9 @@
 
 ## Scrum (05/02)
 #### Christian
-1. 
-2. 
-3. 
+1. While working with Michael and Ryan, we've completed the listview, clicking a cell, moving data over to a new activity. 
+2. Finish up the UI and final details; prepare to present!
+3. Only time and other classes
 
 #### Michael
 1.
@@ -104,9 +104,9 @@
 
 ## Scrum (05/04)
 #### Christian
-1. 
-2. 
-3. 
+1. Wrapped up some UI bugs and ugliness.
+2. Look towards giving a great presentation and how to achieve that
+3. Nothing 👍 
 
 #### Michael
 1.
